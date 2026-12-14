@@ -3,7 +3,7 @@
 
 # --- Web app ------------------------------------------------------------------------------------
 # $BUILDPLATFORM: the bundle is architecture-independent, so never build it under QEMU.
-FROM --platform=$BUILDPLATFORM node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS web
+FROM --platform=$BUILDPLATFORM node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS web
 WORKDIR /build/web
 # Manifests first so the dependency layer is cached until a lockfile changes.
 COPY web/package.json web/pnpm-lock.yaml web/pnpm-workspace.yaml ./

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/chiva/logrono-bus/compare/app-v0.7.2...app-v0.7.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update non-major dependencies ([#65](https://github.com/chiva/logrono-bus/issues/65)) ([0e8c27a](https://github.com/chiva/logrono-bus/commit/0e8c27adf3ce096e1b0bef5e6763b7b03130add5))
+
 ## [0.7.2](https://github.com/chiva/logrono-bus/compare/app-v0.7.1...app-v0.7.2) (2026-11-23)
 
 

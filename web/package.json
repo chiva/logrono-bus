@@ -2,9 +2,9 @@
   "name": "logrono-bus-web",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
-    "node": "26.13.1"
+    "node": "26.15.0"
   },
   "scripts": {
     "gen:types": "openapi-typescript ../contracts/openapi.json --output packages/core/src/types.gen.ts && prettier --write packages/core/src/types.gen.ts",
@@ -21,17 +21,17 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
-    "eslint": "10.15.0",
-    "eslint-plugin-lit": "2.3.1",
-    "eslint-plugin-wc": "3.1.0",
-    "globals": "17.14.0",
+    "eslint": "10.16.0",
+    "eslint-plugin-lit": "2.4.0",
+    "eslint-plugin-wc": "3.1.1",
+    "globals": "17.15.0",
     "happy-dom": "21.0.4",
     "openapi-typescript": "7.13.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0",
+    "typescript-eslint": "8.75.0",
     "vitest": "5.1.2"
   }
 }
